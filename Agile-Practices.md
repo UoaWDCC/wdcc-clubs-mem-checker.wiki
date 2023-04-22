@@ -33,3 +33,6 @@ Sprint cycle length: 2 weeks
 - **Defect:**
     - An issue with the application related to user story tickets that have already been resolved
     - Set Parent to the user story it is related to
+
+### --> Next
+Take a look at the project's [milestones](https://github.com/UoaWDCC/wdcc-clubs-mem-checker/wiki/Milestones)
