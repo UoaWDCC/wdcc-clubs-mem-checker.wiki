@@ -11,3 +11,6 @@
 ### /example/endpoint
 
 ## Prisma Schema
+
+### --> Next
+Take a look at the project [conventions](https://github.com/UoaWDCC/wdcc-clubs-mem-checker/wiki/Conventions).
