@@ -28,3 +28,6 @@ i.e. [ ] to [x]
 ```
     
 - Please check the #pull-requests channel to review new PRs
+
+### --> Next
+Take a look at the project's [agile practices](https://github.com/UoaWDCC/wdcc-clubs-mem-checker/wiki/Agile-Practices).
