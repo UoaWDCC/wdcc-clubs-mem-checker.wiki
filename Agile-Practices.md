@@ -1,3 +1,13 @@
+# Agile Overview
+
+WDCC structures all project teams as agile scrum teams, with slight variations
+to the scrum methodology to work in a university context.
+
+# Sprints
+Sprint cycle length: 2 weeks
+### First week
+- Monday 6-8pm:
+
 # Tickets and Responsibilities
 > Taken from [Agile Ground Rules](https://serena-lau.notion.site/Agile-Ground-Rules-51b14ba60d1b44c6af598ea498ad8b63)
 ## Responsibilities
