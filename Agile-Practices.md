@@ -1,0 +1,25 @@
+# Tickets and Responsibilities
+> Taken from [Agile Ground Rules](https://serena-lau.notion.site/Agile-Ground-Rules-51b14ba60d1b44c6af598ea498ad8b63)
+## Responsibilities
+
+- Please ensure that anything you work on has a GitHub board ticket created before you begin working on it - especially before you make any commits!
+- Everyone is responsible for moving their own tickets as they progress with the ticket task
+    - **To Do:** Ticket has not been started yet
+    - **In Progress:** Ticket is being worked on
+    - **Waiting Test:** ACs have been completed and PR is open for reviews
+    - **Under Test:** PR has been reviewed and merged, and ticket ACs are being manually tested
+    - **Resolved:** All testing has passed and verifies ACs have been successfully implemented
+
+## GitHub Tickets
+
+- **User story:**
+    - This should be a SMALL task related to one of the Epics
+    - Acceptance Criteria to describe exactly what is required for this ticket to be resolved
+    - Set Parent to the feature it is related to and any other parent user stories
+    - Set any other related user stories
+- **Bug:**
+    - An issue with the application discovered while testing a specific user story ticket that has not yet been resolved
+    - Create bug ticket as child of the related user story
+- **Defect:**
+    - An issue with the application related to user story tickets that have already been resolved
+    - Set Parent to the user story it is related to
