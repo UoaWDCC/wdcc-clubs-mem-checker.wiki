@@ -13,6 +13,18 @@
 ### /example/endpoint
 
 ## Prisma Schema
+- Database URL is stored in the environment variable `DATABASE_URL`. 
+- Generate the schema with `yarn prisma generate`
+- Push the schema to the database with `yarn prisma db push`
+
+#### Models
+
+- User model stores user's Google access token, other information from Google, and a list of organisations they are in. 
+- Organisations (clubs) store a name, an optional acronym, a list of users (with a UsersInOrganisations bridging table for a many-to-many relationship) and a list of pages. 
+- Pages store the organisation they are in, a sheet link, a website link, styling information and a list of columns
+- Columns store the original name of the column, and the name they are mapped to
+
+
 
 ### --> Next
 Take a look at the project [conventions](https://github.com/UoaWDCC/wdcc-clubs-mem-checker/wiki/Conventions).
