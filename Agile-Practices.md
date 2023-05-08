@@ -34,5 +34,16 @@ Sprint cycle length: 2 weeks
     - An issue with the application related to user story tickets that have already been resolved
     - Set Parent to the user story it is related to
 
+## Ticket Life Cycle
+A high-level overview of a ticket's life cycle from start to finish.
+
+1. Ticket is created by the PM and added to the project backlog.
+2. Ticket is reviewed and estimated by the team, pulled into the current sprint, and assigned to a developer.
+3. The developer creates a branch for the ticket and begins implementation. Dev changes are continuously pushed to this branch.
+4. After implementation and testing is complete and all required changes are on the branch, the developer creates a Pull Request on the GitHub web interface.
+5. Tech Lead + other developers review the ticket, and changes are requested and made if necessary.
+6. Once the review process is complete, Tech Lead merges this Pull Request into the main branch, and the ticket is closed.
+
+
 ### --> Next
 Take a look at the project's [milestones](https://github.com/UoaWDCC/wdcc-clubs-mem-checker/wiki/Milestones)
