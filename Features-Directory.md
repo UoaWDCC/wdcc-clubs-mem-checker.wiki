@@ -9,6 +9,8 @@
 
 # Server
 
+We use [redocly](https://app.redocly.com/org/wdcc-membership-checker/definition/28470/version/1) to document the api. Edit the `/api/openapi.yaml` to change the documentation of the api, consider installing the [Redocly Visual Studio Code extension](https://marketplace.visualstudio.com/items?itemName=Redocly.openapi-vs-code)
+
 ## Routers
 ### /example/endpoint
 
