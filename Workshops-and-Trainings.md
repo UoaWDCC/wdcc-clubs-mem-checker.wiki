@@ -52,7 +52,7 @@
 
 ### Stashing Changes
 - #### `git stash`
-  Stash your currently uncommitted changes (staged or unstaged). This removes all uncommitted changes from your files but keeps them in a stash. You can run Git stash several times to create multiple stashes. These stashes are only stored locally.
+  Stash your currently uncommitted changes (must be staged). This removes all uncommitted changes from your files but keeps them in a stash. You can run Git stash several times to create multiple stashes. These stashes are only stored locally.
 
   Note: Git does not stash changes made to untracked/ignored files.
 
